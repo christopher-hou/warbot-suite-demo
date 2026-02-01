@@ -1,0 +1,12 @@
+aiocsv==1.2.4
+aiofiles==24.1.0
+aiohttp==3.7.4.post0
+beautifulsoup4==4.11.2
+discord.py==1.7.3
+gspread==6.2.1
+gspread_formatting==1.1.2
+matplotlib==3.7.1
+pnwkit_py==2.6.26
+protobuf==6.31.1
+python-dotenv==1.1.1
+pytz==2023.3
